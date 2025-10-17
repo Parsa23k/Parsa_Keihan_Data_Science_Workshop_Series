@@ -14,5 +14,7 @@ Time Series Exploration & Preparation – Handling, resampling, and structuring 
 Forecasting with Statistical Models – ARIMA, exponential smoothing, and evaluation methods.
 
 💡 Key Features
+
 -Jupyter notebooks with step-by-step explanations and code-along exercises
+
 -Fun, real-life examples and mini-projects for learners of all levels
